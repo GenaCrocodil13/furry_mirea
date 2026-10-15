@@ -1,0 +1,9 @@
+# Fox v3 face projection
+
+Mode: built-in ImageGen. Generated 2026-09-22.
+User explicitly assigned reference photos 1–4 to the fox character.
+References are preserved in `References/fox_v3/1.png` through `4.png`.
+Output: `Assets/Characters/Textures/fox_face_v3.png`.
+This is a generated working texture reference, not a photographic scan.
+
+Use case: identity-preserve. Asset: frontal face projection reference for a 3D game character. The user explicitly labels all four attached images as references for the same fox character. Use image 3 as the main high-detail facial reference; images 1, 2, 4 support face shape. Produce ONE straight-on neutral realistic studio head portrait of this person, NOT a furry design and NOT a finished game character. Preserve the distinctive long fairly straight nose, softly defined rounded tip, gray-green eyes, natural eyebrow shapes and spacing, slightly long oval face, modest cheek volume and natural small closed lips from these references. Do not beautify or substitute a generic idealized face; do not add makeup. Lips gently closed, eyes looking straight ahead, relaxed brow. Hair completely swept tightly back BEHIND the head and ears, NO bangs or hair across the forehead, temples or cheeks. Entire forehead, jawline, chin and ears fully visible, bare skin at sideburns; hair will be modeled separately. Broad flat neutral white illumination, minimal baked shadows, no specular shine; natural pores with neutral skin color, no green lighting. Head exactly upright and centered, no perspective distortion, 100mm portrait lens appearance. Square image, plain neutral gray background, full head from top of skull to base of neck, symmetrical frontal pose, face occupies about 65% of image width and 76% of height. No text, no accessories, no jewelry. The output is only a working texture reference, preserve photographic appearance.

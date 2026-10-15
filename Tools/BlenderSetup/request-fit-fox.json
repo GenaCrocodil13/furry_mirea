@@ -1,0 +1,7 @@
+{
+  "name": "execute_blender_code",
+  "arguments": {
+    "code": "exec(compile(open(r'C:\\Users\\aleks\\OneDrive\\Рабочий стол\\projects\\furr\\Tools\\BlenderSetup\\fit_fox.py', encoding='utf8').read(), r'C:\\Users\\aleks\\OneDrive\\Рабочий стол\\projects\\furr\\Tools\\BlenderSetup\\fit_fox.py', 'exec'), {'__file__': r'C:\\Users\\aleks\\OneDrive\\Рабочий стол\\projects\\furr\\Tools\\BlenderSetup\\fit_fox.py'})",
+    "user_prompt": "Fit the fox FaceBuilder head to the four original user-labelled photographs and save a separate working file."
+  }
+}

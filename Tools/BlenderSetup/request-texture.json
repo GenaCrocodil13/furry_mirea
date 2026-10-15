@@ -1,0 +1,7 @@
+{
+  "arguments": {
+    "user_prompt": "Bake a diagnostic texture from original fox photographs 2 and 3 and verify the MPFB Unity rig.",
+    "code": "exec(compile(open(r'C:\\Users\\aleks\\OneDrive\\Рабочий стол\\projects\\furr\\Tools\\BlenderSetup\\texture_fox.py', encoding='utf8').read(), r'C:\\Users\\aleks\\OneDrive\\Рабочий стол\\projects\\furr\\Tools\\BlenderSetup\\texture_fox.py', 'exec'), {'__file__': r'C:\\Users\\aleks\\OneDrive\\Рабочий стол\\projects\\furr\\Tools\\BlenderSetup\\texture_fox.py'})"
+  },
+  "name": "execute_blender_code"
+}

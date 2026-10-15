@@ -1,0 +1,107 @@
+[
+  {
+    "character": "andrey-bear",
+    "original_filename": "codex-clipboard-0cf29d7b-235f-4f7f-a5ef-41c2dd8558f8.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/andrey-bear/reference-01.png",
+    "sha256": "66474bb12cb87b91262614a93a973a1e82c10e2a3a9b6bc50414f109cfbc1ed9"
+  },
+  {
+    "character": "andrey-vadimovich-owl",
+    "original_filename": "codex-clipboard-e8302198-2833-42d7-bc2a-d836f08895f5.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/andrey-vadimovich-owl/reference-01.png",
+    "sha256": "2bbe160edc2dcf38e5d9c5fbc29bce1159f0af0ef798e9315a0af3efbb3d19d8"
+  },
+  {
+    "character": "andrey-vadimovich-owl",
+    "original_filename": "codex-clipboard-e8e62808-3a55-4db0-a819-35ad73dcf92e.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/andrey-vadimovich-owl/reference-02.png",
+    "sha256": "a0b9b9af91e1a971feed671b081b43d0101519efab6bb749ca13bd373f01beed"
+  },
+  {
+    "character": "andrey-vadimovich-owl",
+    "original_filename": "codex-clipboard-c421cf4f-d801-479e-924d-300b608478e4.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/andrey-vadimovich-owl/reference-03.png",
+    "sha256": "c6a70722e03a31c3a8022f29110e126bcea57446d6d78a5dea9884cb5a2a3013"
+  },
+  {
+    "character": "artyom-raccoon",
+    "original_filename": "codex-clipboard-1f3db2a8-8836-4e27-876f-6f49b2f63e9f.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/artyom-raccoon/reference-01.png",
+    "sha256": "a7425ef71ca469e6cfbcee21339cc0096460cef7ff3109f081b751f7d8d52d6c"
+  },
+  {
+    "character": "artyom-raccoon",
+    "original_filename": "codex-clipboard-d7e6088e-d33b-47f8-a422-31747ac2fad1.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/artyom-raccoon/reference-02.png",
+    "sha256": "3b770e328f48c9e51aece0f0940b8eee2c7152abd3e090458451b8c46577f598"
+  },
+  {
+    "character": "artyom-raccoon",
+    "original_filename": "codex-clipboard-bd9d0c78-cb4e-4354-989e-13023288a9ed.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/artyom-raccoon/reference-03.png",
+    "sha256": "a7425ef71ca469e6cfbcee21339cc0096460cef7ff3109f081b751f7d8d52d6c"
+  },
+  {
+    "character": "igor-deer",
+    "original_filename": "codex-clipboard-cad2a62b-b5ce-42a9-877e-f62412928d61.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/igor-deer/reference-01.png",
+    "sha256": "c8d9fa8ef76ce3219a22f744ed9d34070cb299bcc50124029fdef9ce97442feb"
+  },
+  {
+    "character": "liza-blackcat",
+    "original_filename": "codex-clipboard-b46c1c1f-9fdb-491d-92b1-dc17ad0044ab.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/liza-blackcat/reference-01.png",
+    "sha256": "c44fd384a30e524d62dcaeda110021b6d5d37bdebda0d4b47091247b6645b12b"
+  },
+  {
+    "character": "lyokha-snowleopard",
+    "original_filename": "codex-clipboard-04408012-9b73-4b11-a99f-4111a39d3e52.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/lyokha-snowleopard/reference-01.png",
+    "sha256": "62d88dbb256e145cfb067354cb15f9efa600c74ee66a85a4c712935e61541d4d"
+  },
+  {
+    "character": "lyokha-snowleopard",
+    "original_filename": "codex-clipboard-97d285b6-fed6-49d1-8a63-9c74757a72eb.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/lyokha-snowleopard/reference-02.png",
+    "sha256": "912626c450937b8cc46b5f690e017aa56d501421f067b9ea80f6a0b1d7a1195f"
+  },
+  {
+    "character": "sanya-cat",
+    "original_filename": "codex-clipboard-9d3b0d03-385c-4c7a-853e-34d98116b916.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/sanya-cat/reference-01.png",
+    "sha256": "67b087d5e34bc45ac2817798ea4a0e75df18008e5055b8f5cc557be2c38b72c4"
+  },
+  {
+    "character": "sanya-cat",
+    "original_filename": "codex-clipboard-b745e10f-fd60-439a-a5a3-0c7281a86fe2.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/sanya-cat/reference-02.png",
+    "sha256": "f90d8330669d6a3c7823756cafbd8d2122f8fa7d4d4a4453a2efbdf232c8b925"
+  },
+  {
+    "character": "vanya-husky",
+    "original_filename": "codex-clipboard-568c8844-827d-476d-b190-4c826e6d4ef4.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/vanya-husky/reference-01.png",
+    "sha256": "6228c9304a7d33e0e2262c70c7fc1d08d0ad8ea06312c821777e98f6a6a6d090"
+  },
+  {
+    "character": "vanya-husky",
+    "original_filename": "codex-clipboard-e7374d95-5241-4da7-8f8c-012affaeea1d.png",
+    "available": true,
+    "path": "CharacterReferences/OriginalPhotos/vanya-husky/reference-02.png",
+    "sha256": "ec9613696e87bc0c2686f95a099d60fa7f2905f3688ce1c71e260f544ce4e4a6"
+  }
+]

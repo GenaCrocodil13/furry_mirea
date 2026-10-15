@@ -1,0 +1,6 @@
+{
+  "name": "get_scene_info",
+  "arguments": {
+    "user_prompt": "Verify the saved FaceBuilder workshop and local MCP connection after reopening Blender."
+  }
+}

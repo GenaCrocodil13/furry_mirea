@@ -1,0 +1,69 @@
+# Лиза — чёрная кошка
+
+Дата: 2026-10-09. Инструмент: встроенный ImageGen, не CLI. Это шесть фотографических референсов для генерации модели, а не GLB или импорт в игру. Лиза — отдельный редкий NPC в компьютерном кабинете, не Аня-лиса.
+
+Исходник пользователя: фото 7 — `C:/Users/aleks/AppData/Local/Temp/codex-clipboard-b46c1c1f-9fdb-491d-92b1-dc17ad0044ab.png`.
+
+Чёрная кошка — предварительно выбранный вид. Человеческое узнаваемое лицо сохранено; добавлены два кошачьих уха, шерсть у запястий и один хвост. В исходнике видна только верхняя часть одежды: худи, джинсы и ботинки придуманы как простой полностью закрытый тёмный костюм. Фронт стал общим визуальным якорем для остальных ракурсов. Пирсинг закреплён на анатомически правой стороне нижней губы. Длина волос и задняя сторона костюма также реконструированы из одного портрета.
+
+## Загрузка в Hunyuan
+
+| Файл | Поле/ракурс |
+|---|---|
+| `blackcat-front.png` | Основной фронт |
+| `blackcat-45-left.png` | Камера слева, 45°; нос направлен вправо в кадре |
+| `blackcat-45-right.png` | Камера справа, 45°; нос направлен влево в кадре |
+| `blackcat-left.png` | Профиль, камера слева; нос вправо в кадре |
+| `blackcat-right.png` | Профиль, камера справа; нос влево в кадре |
+| `blackcat-back.png` | Спина |
+
+На всех кадрах проверены: полный рост и поля вокруг ушей/обуви, направления ракурсов, одинаковый костюм и лицо, один хвост, открытые глаза на видимых сторонах. Вид сверху/снизу не входит в этот набор.
+
+## Источники выбранных генераций
+
+- `blackcat-front.png`: `C:\Users\aleks\.codex\generated_images\01a1220b-4e5a-71b3-ad26-11fb35adcd9c\exec-2411284d-1eda-485f-ad98-45cf034eaff2.png`
+- `blackcat-45-left.png`: `C:\Users\aleks\.codex\generated_images\01a1220b-4e5a-71b3-ad26-11fb35adcd9c\exec-c312de7b-77e3-4e5e-a607-f809d3b715f9.png`
+- `blackcat-45-right.png`: `C:\Users\aleks\.codex\generated_images\01a1220b-4e5a-71b3-ad26-11fb35adcd9c\exec-aff778c4-178f-49e8-9b62-57404a40594a.png`
+- `blackcat-left.png`: `C:\Users\aleks\.codex\generated_images\01a1220b-4e5a-71b3-ad26-11fb35adcd9c\exec-2b0ff502-362b-4eda-8dd3-ab2f9027eb90.png`
+- `blackcat-right.png`: `C:\Users\aleks\.codex\generated_images\01a1220b-4e5a-71b3-ad26-11fb35adcd9c\exec-73914131-331b-486b-97a1-95ea6eec84b3.png`
+- `blackcat-back.png`: `C:\Users\aleks\.codex\generated_images\01a1220b-4e5a-71b3-ad26-11fb35adcd9c\exec-9380fd87-ba4b-4353-9679-63734087f9d9.png`
+
+## Точные промпты
+
+### front
+
+```text
+Use case: identity-preserve. Create ONE photorealistic full-body studio reference photograph of Liza, a young adult female furry black-cat university game NPC. Input image 1 is a facial identity reference: preserve this recognizable almost-human face, fair skin, green-gray eyes, straight dark hair reaching shoulders with short blunt bangs, smoky black eyeliner, and one small metallic lower-lip ring on her anatomical RIGHT side (image LEFT in this frontal photograph). Her face remains human-shaped with a human nose and human mouth; absolutely NO animal muzzle. Add two black cat ears emerging above the hair, subtle realistic short black fur at side neck and wrists, and ONE slender black cat tail visible beside the anatomical LEFT leg. Clothing: fully clothed nonsexual dark casual outfit, dark charcoal relaxed unzipped zip hoodie with hood down over plain black crew-neck T-shirt, black straight jeans and simple dark black ankle boots, no logos. Human-shaped five-finger hands and two straight plantigrade human legs. FRONT view, looking directly at camera, eyes fully open, mouth closed, calm neutral expression. Slight symmetrical neutral A-pose: arms down separated a little from torso, hands relaxed fingers clear, feet apart. Single subject centered entire body including cat ears, hair, hands, tail and both feet inside portrait frame with clear margins. Light neutral gray seamless studio background and diffuse even studio light, minimal contact shadow, sharp natural photo texture, eye-level camera with minimal perspective distortion. No additional people, no props, no text, no watermark, no collage. Make a photographic model reconstruction reference rather than a cartoon or 3D render.
+```
+
+### 45-left
+
+```text
+Use case: identity-preserve. Input image 1 is the finalized FRONT studio reference of Liza and is the exact invariant identity, body, costume, materials, and pose anchor. Produce ONE separate photorealistic full-body photograph of the SAME person turned around, not a collage or turntable sheet. Turn the WHOLE subject exactly 45 degrees so her nose points toward the RIGHT edge of the IMAGE. Expose her anatomical LEFT cheek and LEFT side of the body to camera. Three-quarter LEFT view, both eyes still partly visible. This is not a mirrored image. Preserve her exact almost-human face NO animal muzzle, gray-green open eyes when visible, smoky black eyeliner, long straight/loose dark hair with same short blunt bangs, same two black cat ears and same short black fur at neck/wrists. Her one tiny lower-lip metallic ring stays on anatomical RIGHT side: only visible when that side is actually exposed, never move it or invent a second ring. Keep exact charcoal unzipped zip hoodie with hood DOWN, plain black shirt, black straight jeans and same black lug-sole ankle boots. Human five-finger hands and two plantigrade legs. Keep the exact neutral slight A-pose and spacing of feet rotated rigidly with subject, no walking or gesturing. ONE black cat tail from lower back remains gently curved along her anatomical LEFT side (not switched to right), it may overlap or extend silhouette according to camera angle. Full body including ears, hair, hands, entire tail and feet in frame, same portrait proportion with margins, neutral light gray studio seamless background, diffuse even photo lighting, minimal floor contact shadow, sharp natural photo textures, eye-level camera minimal perspective distortion. Do not change clothing/hair/identity/expression/tail anatomy or introduce accessories. Mouth closed. No props, no text/logos/watermarks, no other people, no collage. The only intentional change is requested viewing direction.
+```
+
+### 45-right
+
+```text
+Use case: identity-preserve. Input image 1 is the finalized FRONT studio reference of Liza and is the exact invariant identity, body, costume, materials, and pose anchor. Produce ONE separate photorealistic full-body photograph of the SAME person turned around, not a collage or turntable sheet. Turn the WHOLE subject exactly 45 degrees so her nose points toward the LEFT edge of the IMAGE. Expose her anatomical RIGHT cheek and RIGHT side of the body to camera. Three-quarter RIGHT view, both eyes still partly visible. This is not a mirrored image. Preserve her exact almost-human face NO animal muzzle, gray-green open eyes when visible, smoky black eyeliner, long straight/loose dark hair with same short blunt bangs, same two black cat ears and same short black fur at neck/wrists. Her one tiny lower-lip metallic ring stays on anatomical RIGHT side: only visible when that side is actually exposed, never move it or invent a second ring. Keep exact charcoal unzipped zip hoodie with hood DOWN, plain black shirt, black straight jeans and same black lug-sole ankle boots. Human five-finger hands and two plantigrade legs. Keep the exact neutral slight A-pose and spacing of feet rotated rigidly with subject, no walking or gesturing. ONE black cat tail from lower back remains gently curved along her anatomical LEFT side (not switched to right), it may overlap or extend silhouette according to camera angle. Full body including ears, hair, hands, entire tail and feet in frame, same portrait proportion with margins, neutral light gray studio seamless background, diffuse even photo lighting, minimal floor contact shadow, sharp natural photo textures, eye-level camera minimal perspective distortion. Do not change clothing/hair/identity/expression/tail anatomy or introduce accessories. Mouth closed. No props, no text/logos/watermarks, no other people, no collage. The only intentional change is requested viewing direction.
+```
+
+### left
+
+```text
+Use case: identity-preserve. Input image 1 is the finalized FRONT studio reference of Liza and is the exact invariant identity, body, costume, materials, and pose anchor. Produce ONE separate photorealistic full-body photograph of the SAME person turned around, not a collage or turntable sheet. EXACT 90-degree LEFT profile: nose points to the RIGHT edge of the IMAGE. Expose her anatomical LEFT side only, one eye visible, far eye not visible. Head and torso both exactly profile, do not turn just the head. Preserve her exact almost-human face NO animal muzzle, gray-green open eyes when visible, smoky black eyeliner, long straight/loose dark hair with same short blunt bangs, same two black cat ears and same short black fur at neck/wrists. Her one tiny lower-lip metallic ring stays on anatomical RIGHT side: only visible when that side is actually exposed, never move it or invent a second ring. Keep exact charcoal unzipped zip hoodie with hood DOWN, plain black shirt, black straight jeans and same black lug-sole ankle boots. Human five-finger hands and two plantigrade legs. Keep the exact neutral slight A-pose and spacing of feet rotated rigidly with subject, no walking or gesturing. ONE black cat tail from lower back remains gently curved along her anatomical LEFT side (not switched to right), it may overlap or extend silhouette according to camera angle. Full body including ears, hair, hands, entire tail and feet in frame, same portrait proportion with margins, neutral light gray studio seamless background, diffuse even photo lighting, minimal floor contact shadow, sharp natural photo textures, eye-level camera minimal perspective distortion. Do not change clothing/hair/identity/expression/tail anatomy or introduce accessories. Mouth closed. No props, no text/logos/watermarks, no other people, no collage. The only intentional change is requested viewing direction.
+```
+
+### right
+
+```text
+Use case: identity-preserve. Input image 1 is the finalized FRONT studio reference of Liza and is the exact invariant identity, body, costume, materials, and pose anchor. Produce ONE separate photorealistic full-body photograph of the SAME person turned around, not a collage or turntable sheet. EXACT 90-degree RIGHT profile: nose points to the LEFT edge of the IMAGE. Expose her anatomical RIGHT side only, one eye visible, far eye not visible. Head and torso both exactly profile, do not turn just the head. Preserve her exact almost-human face NO animal muzzle, gray-green open eyes when visible, smoky black eyeliner, long straight/loose dark hair with same short blunt bangs, same two black cat ears and same short black fur at neck/wrists. Her one tiny lower-lip metallic ring stays on anatomical RIGHT side: only visible when that side is actually exposed, never move it or invent a second ring. Keep exact charcoal unzipped zip hoodie with hood DOWN, plain black shirt, black straight jeans and same black lug-sole ankle boots. Human five-finger hands and two plantigrade legs. Keep the exact neutral slight A-pose and spacing of feet rotated rigidly with subject, no walking or gesturing. ONE black cat tail from lower back remains gently curved along her anatomical LEFT side (not switched to right), it may overlap or extend silhouette according to camera angle. Full body including ears, hair, hands, entire tail and feet in frame, same portrait proportion with margins, neutral light gray studio seamless background, diffuse even photo lighting, minimal floor contact shadow, sharp natural photo textures, eye-level camera minimal perspective distortion. Do not change clothing/hair/identity/expression/tail anatomy or introduce accessories. Mouth closed. No props, no text/logos/watermarks, no other people, no collage. The only intentional change is requested viewing direction.
+```
+
+### back
+
+```text
+Use case: identity-preserve. Input image 1 is the finalized FRONT studio reference of Liza and is the exact invariant identity, body, costume, materials, and pose anchor. Produce ONE separate photorealistic full-body photograph of the SAME person turned around, not a collage or turntable sheet. EXACT 180-degree BACK view: show the back of her hair/head, hood, torso, arms and legs, with NO face, eyes, nose, or chest visible. Show her single black cat tail clearly and preserve attachment to lower back. Preserve her exact almost-human face NO animal muzzle, gray-green open eyes when visible, smoky black eyeliner, long straight/loose dark hair with same short blunt bangs, same two black cat ears and same short black fur at neck/wrists. Her one tiny lower-lip metallic ring stays on anatomical RIGHT side: only visible when that side is actually exposed, never move it or invent a second ring. Keep exact charcoal unzipped zip hoodie with hood DOWN, plain black shirt, black straight jeans and same black lug-sole ankle boots. Human five-finger hands and two plantigrade legs. Keep the exact neutral slight A-pose and spacing of feet rotated rigidly with subject, no walking or gesturing. ONE black cat tail from lower back remains gently curved along her anatomical LEFT side (not switched to right), it may overlap or extend silhouette according to camera angle. Full body including ears, hair, hands, entire tail and feet in frame, same portrait proportion with margins, neutral light gray studio seamless background, diffuse even photo lighting, minimal floor contact shadow, sharp natural photo textures, eye-level camera minimal perspective distortion. Do not change clothing/hair/identity/expression/tail anatomy or introduce accessories. Mouth closed. No props, no text/logos/watermarks, no other people, no collage. The only intentional change is requested viewing direction.
+```
+
+

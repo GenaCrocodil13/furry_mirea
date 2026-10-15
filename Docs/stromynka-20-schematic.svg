@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 900" role="img" aria-labelledby="title desc">
+  <title id="title">Стромынка, 20 — схематичный план четырёх этажей</title>
+  <desc id="desc">Условные двухмерные схемы: этажи 1–3 образуют северную перемычку и два крыла вокруг доступного внутреннего двора; четвёртый разделён на два участка. На первом этаже три крупные лестничные зоны с дверями во двор: у 120, 183 и 186/188. Лестница у 183 не доходит до четвёртого этажа. Номера кабинетов показаны диапазонами, без точного масштаба.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, sans-serif; fill: #eaf2ff; }
+      .bg { fill: #0c1420; }
+      .panel { fill: #142235; stroke: #314760; stroke-width: 2; }
+      .wing { fill: none; stroke: #3e5d7d; stroke-width: 56; stroke-linejoin: round; stroke-linecap: butt; }
+      .route { fill: none; stroke: #a4bfdd; stroke-width: 3; stroke-linejoin: round; }
+      .title { font-size: 25px; font-weight: bold; }
+      .sub { font-size: 15px; fill: #9fb4cc; }
+      .band { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .mark { fill: #235477; stroke: #b8ddff; stroke-width: 2; }
+      .entry { fill: #239e78; stroke: #b8f1df; stroke-width: 2; }
+      .special { fill: #e6a548; stroke: #ffe0a9; stroke-width: 2; }
+    </style>
+  </defs>
+  <rect class="bg" width="1080" height="900"/>
+
+  <g transform="translate(20 20)">
+    <rect class="panel" width="510" height="400" rx="13"/>
+    <text class="title" x="24" y="40">1 этаж</text>
+    <text class="sub" x="24" y="64">Вход · медпункт · столовая</text>
+    <path class="wing" d="M85 324 V112 H414 V352"/>
+    <path class="route" d="M85 324 V112 H414 V352"/>
+    <text class="sub" x="214" y="225">двор — улица</text>
+    <text class="sub" x="191" y="246">выходы через лестницы</text>
+    <text class="band" x="105" y="270">1xx</text>
+    <text class="band" x="225" y="120">120–145</text>
+    <text class="band" x="330" y="255">185 / 191.x</text>
+    <text class="small" x="347" y="339">2–9</text>
+    <rect class="mark" x="60" y="87" width="50" height="50" rx="4"/>
+    <text class="small" x="80" y="117">Л</text>
+    <text class="small" x="63" y="160">у 120</text>
+    <rect class="mark" x="389" y="87" width="50" height="50" rx="4"/>
+    <text class="small" x="409" y="117">Л</text>
+    <text class="small" x="378" y="160">у 183</text>
+    <rect class="mark" x="389" y="327" width="50" height="50" rx="4"/>
+    <text class="small" x="409" y="357">Л</text>
+    <text class="small" x="303" y="385">у 186/188</text>
+    <circle class="entry" cx="85" cy="324" r="14"/>
+    <text class="small" x="46" y="365">вход</text>
+    <circle class="special" cx="464" cy="116" r="9"/>
+    <text class="small" x="427" y="93">столовая</text>
+    <text class="small" x="22" y="311">103</text>
+  </g>
+
+  <g transform="translate(550 20)">
+    <rect class="panel" width="510" height="400" rx="13"/>
+    <text class="title" x="24" y="40">2 этаж</text>
+    <text class="sub" x="24" y="64">Длинное восточное крыло</text>
+    <path class="wing" d="M85 284 V112 H414 V350 H335"/>
+    <path class="route" d="M85 284 V112 H414 V350 H335"/>
+    <text class="sub" x="220" y="258">двор</text>
+    <text class="band" x="110" y="256">202–225</text>
+    <text class="band" x="224" y="120">220–239</text>
+    <text class="band" x="341" y="248">242–283</text>
+    <rect class="mark" x="60" y="87" width="50" height="50" rx="4"/>
+    <text class="small" x="80" y="117">Л</text>
+    <rect class="mark" x="389" y="87" width="50" height="50" rx="4"/>
+    <text class="small" x="409" y="117">Л</text>
+    <rect class="mark" x="389" y="325" width="50" height="50" rx="4"/>
+    <text class="small" x="409" y="355">Л</text>
+  </g>
+
+  <g transform="translate(20 440)">
+    <rect class="panel" width="510" height="400" rx="13"/>
+    <text class="title" x="24" y="40">3 этаж</text>
+    <text class="sub" x="24" y="64">Та же схема обхода двора</text>
+    <path class="wing" d="M85 284 V112 H414 V350 H335"/>
+    <path class="route" d="M85 284 V112 H414 V350 H335"/>
+    <text class="sub" x="220" y="258">двор</text>
+    <text class="band" x="110" y="256">300–325</text>
+    <text class="band" x="224" y="120">316–334</text>
+    <text class="band" x="341" y="248">336–381</text>
+    <rect class="mark" x="60" y="87" width="50" height="50" rx="4"/>
+    <text class="small" x="80" y="117">Л</text>
+    <rect class="mark" x="389" y="87" width="50" height="50" rx="4"/>
+    <text class="small" x="409" y="117">Л</text>
+    <rect class="mark" x="389" y="325" width="50" height="50" rx="4"/>
+    <text class="small" x="409" y="355">Л</text>
+  </g>
+
+  <g transform="translate(550 440)">
+    <rect class="panel" width="510" height="400" rx="13"/>
+    <text class="title" x="24" y="40">4 этаж</text>
+    <text class="sub" x="24" y="64">Два участка · лестница у 183 не доходит</text>
+    <path class="wing" d="M85 285 V112 H315"/>
+    <path class="route" d="M85 285 V112 H315"/>
+    <path class="wing" d="M324 340 H430"/>
+    <path class="route" d="M324 340 H430"/>
+    <text class="band" x="106" y="250">401–417</text>
+    <text class="band" x="223" y="120">418–436</text>
+    <text class="band" x="294" y="315">438–460</text>
+    <text class="small" x="379" y="374">актовый зал</text>
+    <rect class="mark" x="60" y="87" width="50" height="50" rx="4"/>
+    <text class="small" x="80" y="117">Л</text>
+    <text class="small" x="60" y="161">у 120</text>
+    <rect class="mark" x="299" y="315" width="50" height="50" rx="4"/>
+    <text class="small" x="319" y="345">Л</text>
+    <text class="small" x="302" y="389">у 186/188</text>
+    <text class="sub" x="172" y="261">нет нарисованного</text>
+    <text class="sub" x="172" y="280">коридора между блоками</text>
+  </g>
+
+  <text class="sub" x="22" y="874">Условная схема, не в масштабе. Л — крупная лестничная зона; двери 1-го этажа ведут во двор.</text>
+</svg>

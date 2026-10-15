@@ -1,0 +1,7 @@
+{
+  "name": "execute_blender_code",
+  "arguments": {
+    "code": "exec(compile(open(r'C:\\Users\\aleks\\OneDrive\\Рабочий стол\\projects\\furr\\Tools\\BlenderSetup\\verify_workshop.py', encoding='utf8').read(), r'C:\\Users\\aleks\\OneDrive\\Рабочий стол\\projects\\furr\\Tools\\BlenderSetup\\verify_workshop.py', 'exec'), {'__file__': r'C:\\Users\\aleks\\OneDrive\\Рабочий стол\\projects\\furr\\Tools\\BlenderSetup\\verify_workshop.py'})",
+    "user_prompt": "Verify MPFB creates a real editable anatomical base and render the FaceBuilder head as clay for inspection."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "source_sha256": "28e6c194c0b0b627b0fd6f857b860f55e5c95aef0cf3bf67fd3d1eb2b2c4ae9e",
+  "head_vertices": 245808,
+  "head_triangles": 435203,
+  "head_materials": [
+    "Material.001"
+  ],
+  "head_texture_images": [
+    {
+      "name": "texture_pbr_20250901",
+      "size": [
+        4096,
+        4096
+      ],
+      "packed": true
+    },
+    {
+      "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+      "size": [
+        4096,
+        4096
+      ],
+      "packed": true
+    },
+    {
+      "name": "texture_pbr_20250901_normal",
+      "size": [
+        4096,
+        4096
+      ],
+      "packed": true
+    }
+  ],
+  "rig_bones": 166,
+  "head_weight_sum_range": [
+    0.9999999701976776,
+    1.0000000298023224
+  ],
+  "pose_test": "Head rotated 25 degrees around local Y; returned to rest",
+  "limitations": [
+    "High-poly review assembly, not optimized for gameplay",
+    "No facial animation or blend shapes",
+    "Fur particle appearance requires a separate Unity material/export pass",
+    "Original human ears retained with user head"
+  ],
+  "preview": "QA/Characters/lisa_assembly_threequarter.png"
+}
