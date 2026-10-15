@@ -10,19 +10,16 @@
 
 ## Получить исходники
 
-Установите Git и Git LFS, затем выполните:
+Установите Git, затем выполните:
 
 ```powershell
-git lfs install
 git clone https://github.com/GenaCrocodil13/furry_mirea.git
 cd furry_mirea
-git lfs pull
-git lfs fsck
 ```
 
 Откройте эту папку через Unity Hub в **Unity 6000.5.8f1** с модулем Windows Build Support (Mono). Первый импорт создаст локальную `Library` и займёт время. Затем откройте `Assets/Scenes/Campus.unity` и нажмите Play. Для открытия игры в редакторе Blender, FaceBuilder и Codex не требуются.
 
-Альтернатива без Git: `furry-mirea-sources.zip` в том же релизе содержит полный снимок публикуемых исходников с моделями. Обычная кнопка GitHub **Download ZIP** в зависимости от настроек репозитория может скачать LFS-указатели вместо бинарных файлов; для готового снимка используйте архив из релиза.
+Git LFS не требуется: модели и Blender-файлы хранятся в обычном Git. Альтернатива без Git: `furry-mirea-sources.zip` в том же релизе содержит полный снимок публикуемых исходников с моделями. Также можно использовать GitHub **Code → Download ZIP**. Проект с исходными материалами большой, поэтому скачивание может занять время.
 
 ## Запуск
 
